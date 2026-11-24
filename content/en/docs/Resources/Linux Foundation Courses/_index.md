@@ -51,6 +51,7 @@ For practitioners who are new to software security, the following progression pr
 | Securing Projects with OpenSSF Scorecard | LFEL1006 | Automated assessment of open-source repository security practices and integration of OpenSSF Scorecard into development workflows. | [Course](https://openssf.org/training/securing-projects-with-openssf-scorecard-course/) |
 | Security Self-Assessments for Open Source Projects | LFEL1005 | Evaluating open-source project security practices, identifying security gaps, and preparing for security reviews and audits. | [Catalog](https://openssf.org/training/) |
 | Developing Secure Software | LFD121 | Secure coding, dependency security, vulnerability prevention, threat modeling, and secure software development fundamentals. | [Course](https://training.linuxfoundation.org/training/developing-secure-software-lfd121/) |
+|  Finding and Fixing Vulnerabilities Using AI |  LFD126 | Shows software developers responsible for their own code and security researchers how to use AI to find and fix vulnerabilities with dependable results. | [Course](https://training.linuxfoundation.org/training/finding-and-fixing-vulnerabilities-using-ai-lfd126/) |
 
 ### 3. DevSecOps and CI/CD Security
 
