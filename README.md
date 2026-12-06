@@ -82,7 +82,7 @@ The effort should be open to all involved in the field of CI/CD, AI, and Securit
 * Rajiv Singh ([@iamrajiv](https://github.com/iamrajiv)), A.P. Moller - Maersk
 * Christine Belzie ([@CBID2](https://github.com/CBID2)), Open Source Contributor
 * Nicolas Villalobos ([@nsvillalobos](https://github.com/nsvillalobos)), Security Engineer
-* Sam Richard ([@ayyYoSam](https://github.com/ayyYoSam)), Jenkins
+* Sam Richard ([@ayyYoSam](https://github.com/ayyYoSam)), Independent
 
 ## New Members
 
