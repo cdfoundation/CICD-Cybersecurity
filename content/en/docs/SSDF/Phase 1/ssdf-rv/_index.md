@@ -119,9 +119,15 @@ To satisfy SSDF RV.1 in a code and prebuild context using open-source tools, the
 <tr>
       <td>
       <a href="https://gitleaks.io/">Gitleaks</a>
-      <p>Prevent hardcoded secrets in code and configs.</p>
+      <p>Detects hardcoded secrets in code and configuration. For a practical workflow combining Gitleaks and TruffleHog, including pre-commit hooks, CI/CD enforcement, Git-history scanning, and remediation, see this <a href="https://en.hackita.it/articoli/secret-scanning-automation/">secret-scanning guide</a>.</p>
     </td> 
-  </tr> 
+  </tr>
+<tr>
+    <td>
+      <a href="https://github.com/trufflesecurity/trufflehog">TruffleHog</a>
+      <p>Scans repositories, filesystems, and other supported sources for secrets, with verification for detector types that support it.</p>
+    </td>
+  </tr>
 <tr>
       <td>
       <a href="https://www.conftest.dev/">Conftest</a>
