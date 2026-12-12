@@ -4,7 +4,6 @@ services:
     image: cicd-sig-cybersecurity-hugo-dev
     volumes:
       - .:/site
+      - /site/node_modules
     ports:
       - "1313:1313"
-    command:
-      ["hugo", "serve", "--bind", "0.0.0.0", "--baseURL", "http://localhost"]

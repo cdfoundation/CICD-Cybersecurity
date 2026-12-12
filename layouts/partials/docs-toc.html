@@ -1,0 +1,50 @@
+<h1>{{ .Title }}</h1>
+<p><a id="guide-overview-link" href="{{ .Site.Home.RelPermalink }}">{{ T "read_guide_overview" }}</a></p>
+<nav aria-label="{{ .Title }}">
+  {{ partial "docs-toc-list.html" . }}
+</nav>
+<script id="docs-legacy-bookmarks">
+(() => {
+  // Keep the original /docs/ heading bookmarks working after the overview moved.
+  const legacyAnchors = new Set([
+    {{ if eq .Site.Language.Lang "es" -}}
+    "implementación-de-herramientas-de-seguridad-de-código-abierto-en-tu-pipeline-cicd",
+    "por-qué-esta-guía",
+    "objetivos-de-cumplimiento",
+    "aviso-legal",
+    {{ else -}}
+    "implementing-open-source-security-and-ai-tooling-in-your-cicd-pipeline",
+    "why-this-guide",
+    "security-frameworks-and-guidance",
+    "secure-software-development-framework-ssdf",
+    "eu-cyber-resilience-act-cra",
+    "ai-security-in-the-cicd-pipeline",
+    "security-across-three-cicd-phases",
+    "phase-1-code-and-prebuild",
+    "phase-2-build-and-deploy",
+    "phase-3-post-deploy",
+    "open-source-security-tooling",
+    "compliance-goals",
+    "additional-resources",
+    "disclaimer",
+    {{ end -}}
+  ]);
+  const followLegacyBookmark = () => {
+    let anchor;
+    try {
+      anchor = decodeURIComponent(location.hash.slice(1));
+    } catch (error) {
+      if (error instanceof URIError) return;
+      throw error;
+    }
+    if (legacyAnchors.has(anchor)) {
+      const overview = new URL(document.getElementById("guide-overview-link").href);
+      overview.search = location.search;
+      overview.hash = anchor;
+      location.replace(overview.href);
+    }
+  };
+  followLegacyBookmark();
+  window.addEventListener("hashchange", followLegacyBookmark);
+})();
+</script>

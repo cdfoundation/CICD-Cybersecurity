@@ -3,9 +3,8 @@
 
 # Default build settings
 [build]
-  command = "npm install postcss-cli && hugo"
+  command = 'PATH="$PWD/node_modules/.bin:$PATH" hugo'
   publish = "public"
 
 [build.environment]
-  HUGO_VERSION = "0.151.2"
-
+  HUGO_VERSION = "0.172.0"

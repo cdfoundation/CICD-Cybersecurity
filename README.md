@@ -2,6 +2,8 @@
 
 [Website](https://cicd-cybersecurity.netlify.app/)
 
+[Documentation index](https://cicd-cybersecurity.netlify.app/docs/) · [Guía en español](https://cicd-cybersecurity.netlify.app/es/) · [Índice en español](https://cicd-cybersecurity.netlify.app/es/docs/)
+
 Continuous Integration and Continuous Delivery (CI/CD) pipelines are critical touchpoints where code-level vulnerabilities, container security, and vulnerability remediation efforts converge in modern software development. As security demands rise across the software lifecycle—from code to cloud—CI/CD teams are increasingly tasked with embedding cybersecurity guardrails directly into their processes. This Guide is dedicated to advancing security tooling within CI/CD pipelines, with a focus on defining DevSecOps best practices and developing frameworks for secure pipeline implementation from code to cloud.
 
 The CD Foundation’s CI/CD Cybersecurity Guide (Special Interest Group) aims to address this challenge by advancing security tooling within CI/CD pipelines. This Guide will identify open-source DevSecOps tools aligned with established secure software development frameworks, integrating them into existing pipelines to ensure end-to-end security from code to cloud

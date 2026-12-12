@@ -3,3 +3,9 @@ other = "Switch to dark mode"
 
 [theme_toggle_to_light]
 other = "Switch to light mode"
+
+[browse_documentation]
+other = "Browse the documentation"
+
+[read_guide_overview]
+other = "Read the guide overview"

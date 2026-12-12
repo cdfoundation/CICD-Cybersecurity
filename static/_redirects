@@ -1,1 +1,23 @@
 /cicd-security-guide/  /docs  301!
+/docs/join-the-project/  /join-the-project/  301!
+/_print/docs/join-the-project/  /_print/join-the-project/  301
+
+/es/docs/phase-1/              /es/docs/ssdf/phase-1/         301
+/es/docs/phase-1/ssdf/         /es/docs/ssdf/phase-1/         301
+/es/docs/phase-1/ssdf/:topic   /es/docs/ssdf/phase-1/:topic   301
+/es/docs/phase-2/              /es/docs/ssdf/phase-2/         301
+/es/docs/phase-2/ssdf/         /es/docs/ssdf/phase-2/         301
+/es/docs/phase-2/ssdf/:topic   /es/docs/ssdf/phase-2/:topic   301
+/es/docs/phase-3/              /es/docs/ssdf/phase-3/         301
+/es/docs/phase-3/ssdf/         /es/docs/ssdf/phase-3/         301
+/es/docs/phase-3/ssdf/:topic   /es/docs/ssdf/phase-3/:topic   301
+
+/es/_print/docs/phase-1/             /es/_print/docs/ssdf/phase-1/         301
+/es/_print/docs/phase-1/ssdf/        /es/_print/docs/ssdf/phase-1/         301
+/es/_print/docs/phase-1/ssdf/:topic  /es/_print/docs/ssdf/phase-1/:topic   301
+/es/_print/docs/phase-2/             /es/_print/docs/ssdf/phase-2/         301
+/es/_print/docs/phase-2/ssdf/        /es/_print/docs/ssdf/phase-2/         301
+/es/_print/docs/phase-2/ssdf/:topic  /es/_print/docs/ssdf/phase-2/:topic   301
+/es/_print/docs/phase-3/             /es/_print/docs/ssdf/phase-3/         301
+/es/_print/docs/phase-3/ssdf/        /es/_print/docs/ssdf/phase-3/         301
+/es/_print/docs/phase-3/ssdf/:topic  /es/_print/docs/ssdf/phase-3/:topic   301

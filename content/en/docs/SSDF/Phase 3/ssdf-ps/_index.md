@@ -263,7 +263,7 @@ To satisfy SSDF PS.2 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://www.keycloak.org/getting-started/getting-started-kube/">Kubernetes RBAC / Keycloak </a>
+      <a href="https://www.keycloak.org/getting-started/getting-started-kube">Kubernetes RBAC / Keycloak </a>
       <p>Restrict who can upload or modify artifacts in registries.</p>
     </td>
   </tr>
@@ -308,7 +308,7 @@ To satisfy SSDF PS.3 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy </a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy </a>
       <p>Create SBOMs and scan for vulnerabilities in deployed systems.</p>
     </td>
   </tr>

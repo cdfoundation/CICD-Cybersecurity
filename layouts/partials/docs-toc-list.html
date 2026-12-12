@@ -1,0 +1,10 @@
+{{ with .Pages }}
+<ul>
+  {{ range . }}
+  <li>
+    <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+    {{ if .IsSection }}{{ partial "docs-toc-list.html" . }}{{ end }}
+  </li>
+  {{ end }}
+</ul>
+{{ end }}

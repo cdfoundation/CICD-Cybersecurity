@@ -121,7 +121,7 @@ To satisfy SSDF PW.1 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p>Scans deployed containers/filesystems for known CVEs in code and dependencies.</p>
    </td>
   </tr>
@@ -303,7 +303,7 @@ To satisfy SSDF PW.4 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p> Scans running containers, filesystems, and Kubernetes clusters; also generates SBOMs.</p>
    </td>
   </tr>
@@ -420,7 +420,7 @@ To satisfy SSDF PW.5 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p>Ongoing scans of deployed containers, filesystems, and Kubernetes clusters.</p>
    </td>
   </tr>
@@ -545,7 +545,7 @@ To satisfy SSDF PW.6 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p>Trivy runs weekly scans on all production container images and hosts → results are signed and logged in Rekor.</p>
    </td>
   </tr>
@@ -684,7 +684,7 @@ To satisfy SSDF PW.8 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p>Scans deployed containers/filesystems for known CVEs in code and dependencies.</p>
    </td>
   </tr>

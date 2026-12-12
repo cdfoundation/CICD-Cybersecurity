@@ -122,7 +122,7 @@ Organizations should produce well-secured software with minimal security vulnera
   </tr>
   <tr>
     <td>
-      <a href="https://bounty.github.com/targets/lgtm.html">LGTM</a>
+      <a href="https://docs.github.com/en/code-security/concepts/code-scanning/codeql/codeql-code-scanning">GitHub CodeQL</a>
       <p>Automated code analysis platform for identifying vulnerabilities and code quality issues in multiple languages. Confirms code components meet security policies before integration.</p>
     </td>
   </tr>
@@ -258,7 +258,7 @@ Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating Funct
   </tr>
   <tr>
     <td>
-      <a href="https://openssf.org/projects/allstar/">Allstar</a>
+      <a href="https://github.com/ossf/allstar">Allstar</a>
       <p>Ensures repositories meet defined configuration criteria before allowing merges.</p>
     </td>
   </tr>
@@ -372,7 +372,7 @@ Reuse Existing, Well-Secured Software When Feasible Instead of Duplicating Funct
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Aqua Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Aqua Trivy</a>
       <p>Scans containers, file systems, and repos for vulnerabilities and misconfigurations.</p>
     </td>
   </tr>

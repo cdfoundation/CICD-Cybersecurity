@@ -217,7 +217,7 @@ To satisfy SSDF PO.3 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p> Post-deployment container, filesystem, and package vulnerability scanning; also generates SBOMs.</p>
     </td>
   </tr>
@@ -392,7 +392,7 @@ To satisfy SSDF PO.4 in a post-deployment context using open-source tools, the f
   </tr>
    <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p>Continuous vulnerability scanning + SBOM generation for running systems.</p>
     </td>
     </tr>
