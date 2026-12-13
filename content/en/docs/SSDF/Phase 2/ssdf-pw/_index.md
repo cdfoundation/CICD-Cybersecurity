@@ -514,7 +514,7 @@ To satisfy SSDF PW.4 in a build and deploy context using open-source tools, the 
   </tr>
   <tr>
     <td>
-      <a href="https://openssf.org/projects/allstar/">Allstar</a>
+      <a href="https://github.com/ossf/allstar">Allstar</a>
       <p>GitHub App enforcing security policies in repos.</p>
     </td>
   </tr>
@@ -875,7 +875,7 @@ To satisfy SSDF PW.6 in a build and deploy context using open-source tools, the 
   </tr> 
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p>Vulnerability scan images/filesystems against SBOMs.</p>
    </td>
   </tr>
@@ -1140,7 +1140,7 @@ To satisfy SSDF PW.8 in a post-deployment context using open-source tools, the f
   </tr>
   <tr>
     <td>
-      <a href="https://trivy.dev/latest/">Trivy</a>
+      <a href="https://trivy.dev/docs/latest/guide/">Trivy</a>
       <p>Run as a CI step after image build, before push to registry</p>
     </td>
   </tr>

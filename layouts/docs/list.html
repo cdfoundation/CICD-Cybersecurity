@@ -1,8 +1,12 @@
 {{ define "main" }}
 <div class="td-content">
+  {{ if eq .Path "/docs" }}
+  {{ partial "docs-toc.html" . }}
+  {{ else }}
   <h1>{{ .Title }}</h1>
-  {{ with .Params.description }}<div class="lead">{{ . | markdownify }}</div>{{ end }}
+  {{ with .Description }}<div class="lead">{{ . | markdownify }}</div>{{ end }}
   {{ .Content }}
   {{ partial "section-index.html" . }}
+  {{ end }}
 </div>
 {{ end }}

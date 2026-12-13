@@ -47,8 +47,11 @@ pygmentsStyle = "tango"
 # Image processing
 [imaging]
 resampleFilter = "CatmullRom"
-quality = 75
 anchor = "smart"
+  [imaging.jpeg]
+  quality = 75
+  [imaging.webp]
+  quality = 75
 
 # Analytics
 [services]
@@ -58,7 +61,7 @@ anchor = "smart"
 # Language configuration
 [languages]
   [languages.en]
-    languageName = "English"
+    label = "English"
     weight = 1
     [languages.en.params]
       title = "CI/CD Cybersecurity Guide | CD Foundation"
@@ -67,7 +70,7 @@ anchor = "smart"
       time_format_blog = "2026.03.14"
   [languages.es]
     contentDir = "content/es"
-    languageName = "Español"
+    label = "Español"
     weight = 2
     [languages.es.params]
       title = "Guía de ciberseguridad para CI/CD | Fundación CD"
@@ -81,13 +84,10 @@ proxy = "direct"
 
   [module.hugoVersion]
   extended = true
-  min = "0.99.0"
+  min = "0.160.1"
 
   [[module.imports]]
-  path = "github.com/google/docsy"
-
-  [[module.imports]]
-  path = "github.com/google/docsy/dependencies"
+  path = "github.com/docsy/docsy/theme"
 
 # 🔑 GOLDMARK CONFIG — THIS FIXES THE <pre> ISSUE
 [markup]
@@ -127,8 +127,8 @@ prism_syntax_highlighting = false
 breadcrumb_disable = false
 footer_about_enable = true
 navbar_logo = true
+navbar_theme = "dark"
 navbar_translucent_over_cover_disable = true
-# Docsy v0.13 dark-mode switch; see: https://github.com/google/docsy/blob/v0.13.0/layouts/_partials/navbar.html
 showLightDarkModeMenu = true
 sidebar_search_disable = false
 # CORRECTED SIDEBAR SETTINGS:

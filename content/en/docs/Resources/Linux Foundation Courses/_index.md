@@ -67,7 +67,7 @@ For practitioners who are new to software security, the following progression pr
 
 | Course | Course ID | Description | Link |
 |---|---|---|---|
-| Security for Software Development Managers | LFD125 | Managing software security programs, identifying vulnerabilities, security leadership, and implementing secure development practices. | [Course](https://training.linuxfoundation.org/training/security-for-software-development-managers-lfs180/) |
+| Security for Software Development Managers | LFD125 | Managing software security programs, identifying vulnerabilities, security leadership, and implementing secure development practices. | [Course](https://training.linuxfoundation.org/training/security-for-software-development-managers-lfd125/) |
 | Understanding the EU Cyber Resilience Act (CRA) | LFEL1001 | EU CRA requirements, manufacturer responsibilities, cybersecurity risk management, and compliance preparation. | [Catalog](https://openssf.org/training/) |
 | Cybersecurity Essentials | LFC108 | Cybersecurity fundamentals, identifying security risks, protecting organizational information, and security awareness. | [Catalog](https://training.linuxfoundation.org/cybersecurity/) |
 | Introduction to Zero Trust | LFS183 | Zero Trust security principles, access controls, identity verification, and protecting digital environments. | [Catalog](https://openssf.org/training/) |

@@ -3,3 +3,9 @@ other = "Cambiar a modo oscuro"
 
 [theme_toggle_to_light]
 other = "Cambiar a modo claro"
+
+[browse_documentation]
+other = "Explorar la documentación"
+
+[read_guide_overview]
+other = "Leer la presentación de la guía"

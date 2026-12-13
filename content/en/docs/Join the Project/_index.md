@@ -4,6 +4,9 @@ linkTitle: "Join the Project"
 description: "Help us build a DevSecOps guide to map open-source tools to industry standards."
 weight: 300
 type: docs
+url: /join-the-project/
+aliases:
+  - /docs/join-the-project/
 ---
 
 
@@ -153,7 +156,6 @@ The CI/CD Cybersecurity initiative includes contributors from across the open-so
 | Kris Stern | Quarky Works |
 | Tracy Ragan | DeployHub |
 | Minyi Chen | Fidelity Investments |
-
 
 
 

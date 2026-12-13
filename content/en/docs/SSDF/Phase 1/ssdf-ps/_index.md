@@ -137,7 +137,7 @@ Help software acquirers ensure that the software they acquire is legitimate and 
       </p>
     </td>
     <td>
-      <a href="https://infra.apache.org/release-signing.html/">Apache Infrastructure Signing Releases</a><p>Supports SSDF by ensuring that Apache software releases are cryptographically signed and verifiable, establishing trusted provenance and protecting against tampered distribution artifacts.</p>
+      <a href="https://infra.apache.org/release-signing.html">Apache Infrastructure Signing Releases</a><p>Supports SSDF by ensuring that Apache software releases are cryptographically signed and verifiable, establishing trusted provenance and protecting against tampered distribution artifacts.</p>
     </td>
   <tr>
     <td>

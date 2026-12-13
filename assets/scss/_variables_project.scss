@@ -16,3 +16,6 @@ $text-secondary: #D1D1D1;  // Muted Gray
 $button-primary-bg: $accent-color;
 $button-primary-text: $text-primary;
 $button-hover-bg: lighten($accent-color, 10%);
+
+// Preserve the original Docsy navbar color in both site themes.
+$td-navbar-bg-color: #0d6efd;

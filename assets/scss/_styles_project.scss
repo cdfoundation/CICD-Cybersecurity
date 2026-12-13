@@ -7,8 +7,26 @@
 }
 
 #td-sidebar-menu {
-  max-height: calc(100vh - 64px);
-  overflow-y: auto;
+  @include media-breakpoint-up(md) {
+    // Keep the search box in place and scroll only the navigation tree.
+    $sidebar-top: $td-navbar-min-height + .25rem;
+    top: $sidebar-top;
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - #{$sidebar-top});
+    height: calc(100dvh - #{$sidebar-top});
+
+    > .td-sidebar__search {
+      flex: none;
+    }
+
+    > #td-section-nav {
+      flex: 1 1 auto;
+      min-height: 0;
+      max-height: none;
+      overflow-y: auto;
+    }
+  }
 }
 
 .td-sidebar-toc {
