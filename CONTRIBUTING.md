@@ -1,7 +1,9 @@
 # Contributing to the CI/CD Cybersecurity Guide
 
 ## Dockerfile and Docker Compose alternative
-Please note that the Dockerfile and Docker Compose instructions are currently supported for the CI/CD Cybersecurity Guide, so that serves an alternative to the steps below where the dependencies are installed locally on your machine.
+Run `docker compose up --build` and open <http://localhost:1313>. The source is mounted for live reload, and npm dependencies are installed in the image rather than on your machine.
+
+After changing `package.json` or `package-lock.json`, run `docker compose up --build --renew-anon-volumes`. This rebuilds the image and replaces the `/site/node_modules` volume so the container uses the updated dependencies.
 
 ## Get Started with Local Development
 If you are running the CI/CD Cybersecurity Guide locally, you can build the site, index its pages for search, and preview the site in your browser:

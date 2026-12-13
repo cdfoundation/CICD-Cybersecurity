@@ -15,9 +15,12 @@ RUN git config --system --add safe.directory /site
 WORKDIR /site
 ENV PATH="/opt/dart-sass:${PATH}"
 
+COPY package.json package-lock.json ./
+RUN npm ci --include=dev
+
 EXPOSE 1313
 ENTRYPOINT []
-CMD ["sh", "-c", "npm ci && exec hugo server --bind 0.0.0.0 --baseURL http://localhost"]
+CMD ["hugo", "server", "--bind", "0.0.0.0", "--baseURL", "http://localhost"]
 
 # docker build -t cicd-sig-cybersecurity-hugo-dev .
 # docker run --rm -p 1313:1313 -v "$(pwd):/site" -v /site/node_modules cicd-sig-cybersecurity-hugo-dev
