@@ -34,6 +34,14 @@ An SBOM identifies software components and dependencies, but may not fully captu
 
 The resulting release evidence should enable teams to determine what was built, what was tested, what was approved, and what was deployed.
 
+#### Worked example: passing CI, wrong release artifact
+
+An evaluation job tests artifact A and records its SHA-256 digest together with the test result and source revision. A later deployment job receives artifact B, built from the same revision, but with a different digest.
+
+The release gate verifies the candidate artifact against the subject digest in the trusted evaluation record. Even if the recorded tests passed, artifact B must be rejected because the evidence refers to A. Artifact A can continue only when the digest also matches the authorized release decision and all other required controls pass.
+
+Retain the digest, evaluation record, release decision, and deployment outcome together. This example illustrates evidence binding; digest equality alone does not establish trusted provenance, a SLSA level, or authorization.
+
 #### AI Security Requirements and Open-Source Tooling
 
 | Framework Reference | Security Activity | CI/CD Implementation | Suggested Open-Source Tools |
